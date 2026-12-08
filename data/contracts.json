@@ -1,0 +1,53 @@
+{
+  "recording": {
+    "Northlight Records": {
+      "type": "recording",
+      "revenue_share": 0.52,
+      "premium_per_stream_min_eur": 0.0045
+    },
+    "Basalt Music": {
+      "type": "recording",
+      "revenue_share": 0.52,
+      "premium_per_stream_min_eur": 0.0045
+    },
+    "Riviera Sound": {
+      "type": "recording",
+      "revenue_share": 0.52,
+      "premium_per_stream_min_eur": null
+    },
+    "Polar Grooves": {
+      "type": "recording",
+      "revenue_share": 0.52,
+      "premium_per_stream_min_eur": null
+    },
+    "Midnight Tape": {
+      "type": "recording",
+      "revenue_share": 0.52,
+      "premium_per_stream_min_eur": null
+    },
+    "Indie Collective": {
+      "type": "recording",
+      "revenue_share": 0.52,
+      "premium_per_stream_min_eur": null
+    }
+  },
+  "publishing": {
+    "Quill Publishing": {
+      "type": "publishing",
+      "revenue_share": 0.15
+    },
+    "Harbor Songs": {
+      "type": "publishing",
+      "revenue_share": 0.15
+    },
+    "Atlas Music Publishing": {
+      "type": "publishing",
+      "revenue_share": 0.15
+    },
+    "Fjord Editions": {
+      "type": "publishing",
+      "revenue_share": 0.15
+    }
+  },
+  "notes": "Fictional terms for a learning project."
+}

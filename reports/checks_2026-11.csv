@@ -1,0 +1,8 @@
+check,status,detail
+Every streamed track exists in the catalogue,PASS,0 unknown track(s)
+Publishing splits sum to 100%,PASS,0 track(s) off 100%
+Every track has a publishing split,FLAG,"missing for TRK040; EUR 2,878.74 held in suspense"
+Pro-rata allocation reconciles to the market royalty pools,PASS,"pools EUR 16,935,965.09 = allocated EUR 16,935,965.09 (of which this close EUR 1,124,677.62, 6.6%)"
+Track level ties to rightsholder statements,PASS,"tracks EUR 1,138,534.20 vs statements EUR 1,138,534.20"
+No negative royalties,PASS,
+Per-stream minimum top-ups reviewed,PASS,"EUR 13,856.58 paid above pro-rata to meet minimums (cost to review)"
